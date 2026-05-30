@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="750" viewBox="0 0 500 750" role="img" aria-label="No poster available">
+  <rect width="500" height="750" fill="#202124"/>
+  <rect x="46" y="46" width="408" height="658" rx="18" fill="#2f3136" stroke="#5f6368" stroke-width="4"/>
+  <path d="M158 252h184v144H158z" fill="#3c4043" stroke="#80868b" stroke-width="6"/>
+  <path d="M178 376l54-66 46 52 30-34 54 48z" fill="#80868b"/>
+  <circle cx="306" cy="292" r="22" fill="#9aa0a6"/>
+  <text x="250" y="472" text-anchor="middle" fill="#f1f3f4" font-family="Arial, sans-serif" font-size="34" font-weight="700">No Poster</text>
+  <text x="250" y="520" text-anchor="middle" fill="#bdc1c6" font-family="Arial, sans-serif" font-size="26">Available</text>
+</svg>
